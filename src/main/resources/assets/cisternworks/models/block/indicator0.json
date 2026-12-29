@@ -1,0 +1,108 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "gunmetal": "cisternworks:block/gunmetal",
+    "green": "cisternworks:block/green",
+    "glaze": "cisternworks:block/glaze",
+    "particle": "cisternworks:block/gunmetal"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        6,
+        14
+      ],
+      "to": [
+        13,
+        14,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#gunmetal"
+        },
+        "east": {
+          "texture": "#gunmetal"
+        },
+        "south": {
+          "texture": "#gunmetal"
+        },
+        "west": {
+          "texture": "#gunmetal"
+        },
+        "up": {
+          "texture": "#gunmetal"
+        },
+        "down": {
+          "texture": "#gunmetal"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        7,
+        13
+      ],
+      "to": [
+        12,
+        13,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#green"
+        },
+        "east": {
+          "texture": "#green"
+        },
+        "south": {
+          "texture": "#green"
+        },
+        "west": {
+          "texture": "#green"
+        },
+        "up": {
+          "texture": "#green"
+        },
+        "down": {
+          "texture": "#green"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        9,
+        12.8
+      ],
+      "to": [
+        11,
+        11,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#glaze"
+        },
+        "east": {
+          "texture": "#glaze"
+        },
+        "south": {
+          "texture": "#glaze"
+        },
+        "west": {
+          "texture": "#glaze"
+        },
+        "up": {
+          "texture": "#glaze"
+        },
+        "down": {
+          "texture": "#glaze"
+        }
+      }
+    }
+  ],
+  "ambientocclusion": false
+}

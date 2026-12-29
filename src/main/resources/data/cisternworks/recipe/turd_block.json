@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cisternworks:turd"
+    },
+    {
+      "item": "cisternworks:turd"
+    },
+    {
+      "item": "cisternworks:turd"
+    },
+    {
+      "item": "cisternworks:turd"
+    },
+    {
+      "item": "cisternworks:turd"
+    },
+    {
+      "item": "cisternworks:turd"
+    },
+    {
+      "item": "cisternworks:turd"
+    },
+    {
+      "item": "cisternworks:turd"
+    },
+    {
+      "item": "cisternworks:turd"
+    }
+  ],
+  "result": {
+    "id": "cisternworks:turd_block",
+    "count": 1
+  }
+}

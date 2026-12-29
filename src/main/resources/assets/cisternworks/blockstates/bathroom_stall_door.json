@@ -1,0 +1,260 @@
+{
+  "variants": {
+    "facing=north,half=lower,hinge=left,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 0
+    },
+    "facing=north,half=lower,hinge=right,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 0
+    },
+    "facing=north,half=lower,hinge=left,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 90
+    },
+    "facing=north,half=lower,hinge=right,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 270
+    },
+    "facing=east,half=lower,hinge=left,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 90
+    },
+    "facing=east,half=lower,hinge=right,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 90
+    },
+    "facing=east,half=lower,hinge=left,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 180
+    },
+    "facing=east,half=lower,hinge=right,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 0
+    },
+    "facing=south,half=lower,hinge=left,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 180
+    },
+    "facing=south,half=lower,hinge=right,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 180
+    },
+    "facing=south,half=lower,hinge=left,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 270
+    },
+    "facing=south,half=lower,hinge=right,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 90
+    },
+    "facing=west,half=lower,hinge=left,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 270
+    },
+    "facing=west,half=lower,hinge=right,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 270
+    },
+    "facing=west,half=lower,hinge=left,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 0
+    },
+    "facing=west,half=lower,hinge=right,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door00",
+      "y": 180
+    },
+    "facing=north,half=lower,hinge=left,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 0
+    },
+    "facing=north,half=lower,hinge=right,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 0
+    },
+    "facing=north,half=lower,hinge=left,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 90
+    },
+    "facing=north,half=lower,hinge=right,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 270
+    },
+    "facing=east,half=lower,hinge=left,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 90
+    },
+    "facing=east,half=lower,hinge=right,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 90
+    },
+    "facing=east,half=lower,hinge=left,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 180
+    },
+    "facing=east,half=lower,hinge=right,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 0
+    },
+    "facing=south,half=lower,hinge=left,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 180
+    },
+    "facing=south,half=lower,hinge=right,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 180
+    },
+    "facing=south,half=lower,hinge=left,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 270
+    },
+    "facing=south,half=lower,hinge=right,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 90
+    },
+    "facing=west,half=lower,hinge=left,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 270
+    },
+    "facing=west,half=lower,hinge=right,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 270
+    },
+    "facing=west,half=lower,hinge=left,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 0
+    },
+    "facing=west,half=lower,hinge=right,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door01",
+      "y": 180
+    },
+    "facing=north,half=upper,hinge=left,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 0
+    },
+    "facing=north,half=upper,hinge=right,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 0
+    },
+    "facing=north,half=upper,hinge=left,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 90
+    },
+    "facing=north,half=upper,hinge=right,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 270
+    },
+    "facing=east,half=upper,hinge=left,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 90
+    },
+    "facing=east,half=upper,hinge=right,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 90
+    },
+    "facing=east,half=upper,hinge=left,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 180
+    },
+    "facing=east,half=upper,hinge=right,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 0
+    },
+    "facing=south,half=upper,hinge=left,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 180
+    },
+    "facing=south,half=upper,hinge=right,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 180
+    },
+    "facing=south,half=upper,hinge=left,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 270
+    },
+    "facing=south,half=upper,hinge=right,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 90
+    },
+    "facing=west,half=upper,hinge=left,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 270
+    },
+    "facing=west,half=upper,hinge=right,locked=false,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 270
+    },
+    "facing=west,half=upper,hinge=left,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 0
+    },
+    "facing=west,half=upper,hinge=right,locked=false,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door10",
+      "y": 180
+    },
+    "facing=north,half=upper,hinge=left,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 0
+    },
+    "facing=north,half=upper,hinge=right,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 0
+    },
+    "facing=north,half=upper,hinge=left,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 90
+    },
+    "facing=north,half=upper,hinge=right,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 270
+    },
+    "facing=east,half=upper,hinge=left,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 90
+    },
+    "facing=east,half=upper,hinge=right,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 90
+    },
+    "facing=east,half=upper,hinge=left,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 180
+    },
+    "facing=east,half=upper,hinge=right,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 0
+    },
+    "facing=south,half=upper,hinge=left,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 180
+    },
+    "facing=south,half=upper,hinge=right,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 180
+    },
+    "facing=south,half=upper,hinge=left,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 270
+    },
+    "facing=south,half=upper,hinge=right,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 90
+    },
+    "facing=west,half=upper,hinge=left,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 270
+    },
+    "facing=west,half=upper,hinge=right,locked=true,open=false": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 270
+    },
+    "facing=west,half=upper,hinge=left,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 0
+    },
+    "facing=west,half=upper,hinge=right,locked=true,open=true": {
+      "model": "cisternworks:block/bathroom_stall_door11",
+      "y": 180
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "title": "Indoor Plumbing",
+    "description": "Craft a porcelain toilet",
+    "icon": {
+      "id": "cisternworks:porcelain_toilet"
+    },
+    "background": "cisternworks:textures/block/cyan_bathroom_tiles.png"
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cisternworks:porcelain_toilet"
+          }
+        ]
+      }
+    }
+  }
+}

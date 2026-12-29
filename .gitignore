@@ -1,0 +1,15 @@
+.gradle/
+build/
+inspection/
+libs/
+dist/
+run*/
+*.log
+.vscode/
+.idea/
+*.iml
+__pycache__/
+*.pyc
+.env
+.env.*
+local.properties

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "title": "Full Circle",
+    "description": "Produce your first fertilizer",
+    "icon": {
+      "id": "cisternworks:fertilizer"
+    }
+  },
+  "criteria": {
+    "get": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cisternworks:fertilizer"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "cisternworks:root"
+}

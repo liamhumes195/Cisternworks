@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cisternworks:water_filter"
+    },
+    {
+      "item": "create:mechanical_pump"
+    },
+    {
+      "item": "create:brass_casing"
+    },
+    {
+      "item": "create:fluid_tank"
+    }
+  ],
+  "result": {
+    "id": "cisternworks:sewage_treatment_machine",
+    "count": 1
+  }
+}

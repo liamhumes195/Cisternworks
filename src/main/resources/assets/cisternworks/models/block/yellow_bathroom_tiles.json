@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "cisternworks:block/yellow_bathroom_tiles"
+  }
+}
